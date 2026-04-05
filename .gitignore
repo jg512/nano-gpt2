@@ -1,0 +1,55 @@
+# ----------------------
+# OS generated files
+# ----------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------
+# Logs
+# ----------------------
+*.log
+logs/
+
+# ----------------------
+# Environment variables
+# ----------------------
+.env
+.env.*
+
+# ----------------------
+# Dependency directories
+# ----------------------
+node_modules/
+vendor/
+
+# ----------------------
+# Build / output folders
+# ----------------------
+dist/
+build/
+out/
+
+# ----------------------
+# IDE / Editor files
+# ----------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ----------------------
+# Python (if applicable)
+# ----------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# ----------------------
+# Misc
+# ----------------------
+*.tmp
+*.temp
+*.bak

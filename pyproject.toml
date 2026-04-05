@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nano-gpt2"
+version = "0.1.0"
+description = "An educational GPT-2 style language model implementation."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Jan Grundl" }]
+dependencies = [
+  "torch>=2.1",
+]
+
+[tool.setuptools]
+include-package-data = true
+
